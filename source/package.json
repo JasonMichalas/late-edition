@@ -1,0 +1,1 @@
+{"name":"late-edition","type":"module","private":true,"scripts":{"build":"node pack.cjs","test":"node scenarios.js","check":"node playtest.cjs"},"dependencies":{"three":"0.170.0"},"devDependencies":{"esbuild":"0.28.2","playwright-core":"1.66.0"}}
